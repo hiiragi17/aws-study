@@ -1,0 +1,40 @@
+# === 環境変数・秘密情報 (最重要) ===
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+config/master.key
+config/credentials/*.key
+
+# === Rails 標準 ===
+*.log
+*.sqlite3
+*.sqlite3-*
+/log/*
+/tmp/*
+!/log/.keep
+!/tmp/.keep
+/storage/*
+!/storage/.keep
+/public/assets
+.byebug_history
+/node_modules
+/vendor/bundle
+
+# === Docker ===
+docker-compose.override.yml
+
+# === AWS / IaC (Phase 5以降で必要になる) ===
+.aws/
+aws-credentials*
+*.tfstate
+*.tfstate.backup
+.terraform/
+
+# === エディタ・OS ===
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
